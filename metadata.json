@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow",
+  "description": "A modern, responsive To-Do List and task management dashboard built with React, TypeScript, and Express.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
