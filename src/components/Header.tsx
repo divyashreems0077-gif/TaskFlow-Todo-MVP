@@ -38,7 +38,7 @@ export function Header({
         </button>
 
         <div className="flex items-center gap-2 text-sm min-w-0">
-          <span className="hidden sm:inline text-slate-500 whitespace-nowrap">Workspace</span>
+          <span className="hidden sm:inline text-slate-500 whitespace-nowrap">TaskFlow Workspace</span>
           <span className="hidden sm:inline text-slate-300" aria-hidden="true">
             /
           </span>
@@ -59,3 +59,4 @@ export function Header({
     </header>
   );
 }
+
